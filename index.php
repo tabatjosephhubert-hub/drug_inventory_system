@@ -488,7 +488,7 @@ while ($r = $all_drugs->fetch_assoc()) {
     <!-- TOP BAR -->
     <div class="topbar">
         <div>
-            <div class="page-title">Drug Inventory System</div>
+            <div class="page-title">Drug Inventory ulog System</div>
             <div class="page-subtitle">Manage and monitor your drugs stock</div>
         </div>
         <div class="topbar-actions">
